@@ -208,6 +208,11 @@ src.manual = "refs/heads/linux-7.0.y"
 fetch.git = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
 rev = "refs/heads/linux-7.0.y"
 
+[kernel-sunxi64-branch-linux-7-3-y]
+src.manual = "refs/heads/linux-7.3.y"
+fetch.git = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+rev = "refs/heads/linux-7.3.y"
+
 [kernel-x86-branch-linux-7-0-y]
 src.manual = "refs/heads/linux-7.0.y"
 fetch.git = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"

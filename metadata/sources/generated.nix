@@ -553,6 +553,19 @@
       sha256 = "sha256-vAYtjZMpta9gYOEV7qLFt/rSQCJsFR7CcOEyquX0mCo=";
     };
   };
+  kernel-sunxi64-branch-linux-7-3-y = {
+    pname = "kernel-sunxi64-branch-linux-7-3-y";
+    version = "1a0388846138eda9f6eb4258ff227a223afc2f52";
+    src = fetchgit {
+      url = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git";
+      rev = "1a0388846138eda9f6eb4258ff227a223afc2f52";
+      fetchSubmodules = false;
+      deepClone = false;
+      leaveDotGit = false;
+      sparseCheckout = [ ];
+      sha256 = "sha256-xzTpaALNqEWA6bPv/xwtnokSfIfQC7jaybbRkzv4pIM=";
+    };
+  };
   kernel-x86-branch-linux-7-0-y = {
     pname = "kernel-x86-branch-linux-7-0-y";
     version = "458c6079fc1d41d564c37679c8ace02cd83ee817";

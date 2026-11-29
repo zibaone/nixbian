@@ -26,5 +26,9 @@
   "v26.5.1": {
     "rev": "v26.5.1",
     "hash": "sha256-WJygnpgK/J18oDJjJYuCursd02blTrIBWxX91LsTgx4="
+  },
+  "v26.11.0-trunk.140": {
+    "rev": "fccff8066590a64dcbad9d8938abf8280b15d941",
+    "hash": "sha256-6LilglNjc5BCq/ALXq793yGq5AcWdU6faLVix4xbxzE="
   }
 }
