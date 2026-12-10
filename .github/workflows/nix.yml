@@ -35,7 +35,7 @@ jobs:
     - uses: DeterminateSystems/magic-nix-cache-action@v15
 
     - name: "Setup Cachix Cache"
-      uses: cachix/cachix-action@v17
+      uses: cachix/cachix-action@v18
       if: ${{ github.event_name != 'pull_request' && env.CACHIX_AUTH_TOKEN != '' }}
       with:
         name: havenos
