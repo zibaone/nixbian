@@ -7,19 +7,6 @@
   dockerTools,
 }:
 {
-  kernel-arm64-branch-lenovo-x13s-linux-7-0-y = {
-    pname = "kernel-arm64-branch-lenovo-x13s-linux-7-0-y";
-    version = "d73346660f8f61ffb6e716c68ad97687eb63a8c7";
-    src = fetchgit {
-      url = "https://github.com/steev/linux.git";
-      rev = "d73346660f8f61ffb6e716c68ad97687eb63a8c7";
-      fetchSubmodules = false;
-      deepClone = false;
-      leaveDotGit = false;
-      sparseCheckout = [ ];
-      sha256 = "sha256-vCGwSplTWTchyA6xcWhornGjr7GpytHwXNAAtMp10AY=";
-    };
-  };
   kernel-arm64-branch-linux-7-0-y = {
     pname = "kernel-arm64-branch-linux-7-0-y";
     version = "458c6079fc1d41d564c37679c8ace02cd83ee817";
@@ -48,10 +35,10 @@
   };
   kernel-filogic-branch-6-12-main = {
     pname = "kernel-filogic-branch-6-12-main";
-    version = "b864732ee285e7868fb0857d69a8ff349e37003e";
+    version = "cc5751a4c919e564d13e629a0a7d64aa0e3efa1d";
     src = fetchgit {
       url = "https://github.com/frank-w/BPI-Router-Linux.git";
-      rev = "b864732ee285e7868fb0857d69a8ff349e37003e";
+      rev = "cc5751a4c919e564d13e629a0a7d64aa0e3efa1d";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
@@ -61,10 +48,10 @@
   };
   kernel-generic-branch-linux-6-12-y = {
     pname = "kernel-generic-branch-linux-6-12-y";
-    version = "85d82e0d7c2dfd3e75d34f35b7ebbf41f45c9c4e";
+    version = "013075f5de70b3c9e3d12bd3fd15e18faad91552";
     src = fetchgit {
       url = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git";
-      rev = "85d82e0d7c2dfd3e75d34f35b7ebbf41f45c9c4e";
+      rev = "013075f5de70b3c9e3d12bd3fd15e18faad91552";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
@@ -87,10 +74,10 @@
   };
   kernel-generic-branch-linux-6-18-y = {
     pname = "kernel-generic-branch-linux-6-18-y";
-    version = "2926d88bb7fc4608fd942453d929c39e4e5ec006";
+    version = "faea3d7bf80f735e5d82e7aff9702cf9001fdb07";
     src = fetchgit {
       url = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git";
-      rev = "2926d88bb7fc4608fd942453d929c39e4e5ec006";
+      rev = "faea3d7bf80f735e5d82e7aff9702cf9001fdb07";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
@@ -100,15 +87,15 @@
   };
   kernel-generic-branch-linux-6-6-y = {
     pname = "kernel-generic-branch-linux-6-6-y";
-    version = "0aebf2870d53a8d97e02a99e2103ea0b38950c1b";
+    version = "92d8838b168bf8ed26c1ac4cc2704287f121cb75";
     src = fetchgit {
       url = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git";
-      rev = "0aebf2870d53a8d97e02a99e2103ea0b38950c1b";
+      rev = "92d8838b168bf8ed26c1ac4cc2704287f121cb75";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-MS9/mk8/gO+z6jR+3Y4EV2fgAKIX6gniwnhgyieVBeE=";
+      sha256 = "0f2svh50snpfycs7g2hq4kmn7apx9j4d99k8xzm2h9b3b7070yi3";
     };
   };
   kernel-generic-branch-linux-7-0-y = {
@@ -122,19 +109,6 @@
       leaveDotGit = false;
       sparseCheckout = [ ];
       sha256 = "sha256-vAYtjZMpta9gYOEV7qLFt/rSQCJsFR7CcOEyquX0mCo=";
-    };
-  };
-  kernel-generic-branch-odroid-6-6-y = {
-    pname = "kernel-generic-branch-odroid-6-6-y";
-    version = "2721ed4be281c9022b27f0c62618aa7b9fbf6a87";
-    src = fetchgit {
-      url = "https://github.com/hardkernel/linux";
-      rev = "2721ed4be281c9022b27f0c62618aa7b9fbf6a87";
-      fetchSubmodules = false;
-      deepClone = false;
-      leaveDotGit = false;
-      sparseCheckout = [ ];
-      sha256 = "sha256-3BlUh0NrwfdLOX5aVh3vYqvpgkSubP/MSSX/exbUoBA=";
     };
   };
   kernel-generic-branch-rk-6-1-rkr5-1 = {
@@ -191,10 +165,10 @@
   };
   kernel-k3-branch-ti-linux-6-18-y = {
     pname = "kernel-k3-branch-ti-linux-6-18-y";
-    version = "97becb13b81c314c1d17fcf2226aac9a32086f3d";
+    version = "63ef7e2f5df9b37eb96b346335c01a11d90f7b7d";
     src = fetchgit {
       url = "https://github.com/TexasInstruments/ti-linux-kernel";
-      rev = "97becb13b81c314c1d17fcf2226aac9a32086f3d";
+      rev = "63ef7e2f5df9b37eb96b346335c01a11d90f7b7d";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
@@ -256,10 +230,10 @@
   };
   kernel-meson64-branch-linux-6-18-y = {
     pname = "kernel-meson64-branch-linux-6-18-y";
-    version = "2926d88bb7fc4608fd942453d929c39e4e5ec006";
+    version = "faea3d7bf80f735e5d82e7aff9702cf9001fdb07";
     src = fetchgit {
       url = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git";
-      rev = "2926d88bb7fc4608fd942453d929c39e4e5ec006";
+      rev = "faea3d7bf80f735e5d82e7aff9702cf9001fdb07";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
@@ -282,15 +256,15 @@
   };
   kernel-nuvoton-ma35d1-branch-master = {
     pname = "kernel-nuvoton-ma35d1-branch-master";
-    version = "fd283f6236c07c22e94d654859ea16568c9ef9bf";
+    version = "ebe7c9541dc1ea46a5d76282235d2f5fae343978";
     src = fetchgit {
       url = "https://github.com/OpenNuvoton/MA35D1_linux-5.10.y.git";
-      rev = "fd283f6236c07c22e94d654859ea16568c9ef9bf";
+      rev = "ebe7c9541dc1ea46a5d76282235d2f5fae343978";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-cpFplEsztuzFDEakuu6VAWp/WeWVsHORm5PdX3pnQO0=";
+      sha256 = "0irjfgph25nigdvi5pb1qx0wsjm3bb2xy3kxq1qpvk4ym4s83ghl";
     };
   };
   kernel-phytium-embedded-branch-linux-6-6 = {
@@ -360,10 +334,10 @@
   };
   kernel-rockchip64-branch-linux-6-18-y = {
     pname = "kernel-rockchip64-branch-linux-6-18-y";
-    version = "2926d88bb7fc4608fd942453d929c39e4e5ec006";
+    version = "faea3d7bf80f735e5d82e7aff9702cf9001fdb07";
     src = fetchgit {
       url = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git";
-      rev = "2926d88bb7fc4608fd942453d929c39e4e5ec006";
+      rev = "faea3d7bf80f735e5d82e7aff9702cf9001fdb07";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
@@ -386,15 +360,15 @@
   };
   kernel-sm8250-branch-linux-6-18-y = {
     pname = "kernel-sm8250-branch-linux-6-18-y";
-    version = "2926d88bb7fc4608fd942453d929c39e4e5ec006";
+    version = "faea3d7bf80f735e5d82e7aff9702cf9001fdb07";
     src = fetchgit {
       url = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git";
-      rev = "2926d88bb7fc4608fd942453d929c39e4e5ec006";
+      rev = "faea3d7bf80f735e5d82e7aff9702cf9001fdb07";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-u7P2cN0R97DfIoWvTGK7cmAu6+z0TDpKnQS9k0VDmB8=";
+      sha256 = "15sxf1db59gx4s3ip5ymqlkzq755h6wbmnysnxpr394jlsqj93f6";
     };
   };
   kernel-sm8250-branch-linux-6-19-y = {
@@ -412,15 +386,15 @@
   };
   kernel-sm8550-branch-linux-6-18-y = {
     pname = "kernel-sm8550-branch-linux-6-18-y";
-    version = "2926d88bb7fc4608fd942453d929c39e4e5ec006";
+    version = "faea3d7bf80f735e5d82e7aff9702cf9001fdb07";
     src = fetchgit {
       url = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git";
-      rev = "2926d88bb7fc4608fd942453d929c39e4e5ec006";
+      rev = "faea3d7bf80f735e5d82e7aff9702cf9001fdb07";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-u7P2cN0R97DfIoWvTGK7cmAu6+z0TDpKnQS9k0VDmB8=";
+      sha256 = "15sxf1db59gx4s3ip5ymqlkzq755h6wbmnysnxpr394jlsqj93f6";
     };
   };
   kernel-sm8550-branch-linux-7-0-y = {
@@ -477,28 +451,28 @@
   };
   kernel-sunxi-branch-linux-6-12-y = {
     pname = "kernel-sunxi-branch-linux-6-12-y";
-    version = "85d82e0d7c2dfd3e75d34f35b7ebbf41f45c9c4e";
+    version = "013075f5de70b3c9e3d12bd3fd15e18faad91552";
     src = fetchgit {
       url = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git";
-      rev = "85d82e0d7c2dfd3e75d34f35b7ebbf41f45c9c4e";
+      rev = "013075f5de70b3c9e3d12bd3fd15e18faad91552";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-fgvY6kd8lv816/DG2gO1nEmqwQslDR9yFr5g4eItKVY=";
+      sha256 = "05v1h4f0d4byh2zxsvcygwdrzcycgps8kh6l48b0g5vglqq8shja";
     };
   };
   kernel-sunxi-branch-linux-6-18-y = {
     pname = "kernel-sunxi-branch-linux-6-18-y";
-    version = "2926d88bb7fc4608fd942453d929c39e4e5ec006";
+    version = "faea3d7bf80f735e5d82e7aff9702cf9001fdb07";
     src = fetchgit {
       url = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git";
-      rev = "2926d88bb7fc4608fd942453d929c39e4e5ec006";
+      rev = "faea3d7bf80f735e5d82e7aff9702cf9001fdb07";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-u7P2cN0R97DfIoWvTGK7cmAu6+z0TDpKnQS9k0VDmB8=";
+      sha256 = "15sxf1db59gx4s3ip5ymqlkzq755h6wbmnysnxpr394jlsqj93f6";
     };
   };
   kernel-sunxi-branch-linux-7-0-y = {
@@ -516,23 +490,23 @@
   };
   kernel-sunxi64-branch-linux-6-12-y = {
     pname = "kernel-sunxi64-branch-linux-6-12-y";
-    version = "85d82e0d7c2dfd3e75d34f35b7ebbf41f45c9c4e";
+    version = "013075f5de70b3c9e3d12bd3fd15e18faad91552";
     src = fetchgit {
       url = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git";
-      rev = "85d82e0d7c2dfd3e75d34f35b7ebbf41f45c9c4e";
+      rev = "013075f5de70b3c9e3d12bd3fd15e18faad91552";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-fgvY6kd8lv816/DG2gO1nEmqwQslDR9yFr5g4eItKVY=";
+      sha256 = "05v1h4f0d4byh2zxsvcygwdrzcycgps8kh6l48b0g5vglqq8shja";
     };
   };
   kernel-sunxi64-branch-linux-6-18-y = {
     pname = "kernel-sunxi64-branch-linux-6-18-y";
-    version = "2926d88bb7fc4608fd942453d929c39e4e5ec006";
+    version = "faea3d7bf80f735e5d82e7aff9702cf9001fdb07";
     src = fetchgit {
       url = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git";
-      rev = "2926d88bb7fc4608fd942453d929c39e4e5ec006";
+      rev = "faea3d7bf80f735e5d82e7aff9702cf9001fdb07";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
@@ -594,15 +568,15 @@
   };
   src-arm-trusted-firmware-branch-ti-tfa-2-14-y = {
     pname = "src-arm-trusted-firmware-branch-ti-tfa-2-14-y";
-    version = "756dd70d3ef34d7a308370d941c9ff126cb6af30";
+    version = "337766272f5322fa2089215510dc763a0b004e41";
     src = fetchgit {
       url = "https://github.com/TexasInstruments/arm-trusted-firmware";
-      rev = "756dd70d3ef34d7a308370d941c9ff126cb6af30";
+      rev = "337766272f5322fa2089215510dc763a0b004e41";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "0cv4wiyj879hz1is3mcki13v6khw2pq9h45545m16s4rqmvl89v4";
+      sha256 = "140bay2mgzq697w9gikv5s258wcgw5fp145gyryrza3464763lb9";
     };
   };
   src-arm-trusted-firmware-tag-11-00-09 = {
@@ -659,10 +633,10 @@
   };
   src-bpi-router-linux-branch-6-12-main = {
     pname = "src-bpi-router-linux-branch-6-12-main";
-    version = "b864732ee285e7868fb0857d69a8ff349e37003e";
+    version = "cc5751a4c919e564d13e629a0a7d64aa0e3efa1d";
     src = fetchgit {
       url = "https://github.com/frank-w/BPI-Router-Linux.git";
-      rev = "b864732ee285e7868fb0857d69a8ff349e37003e";
+      rev = "cc5751a4c919e564d13e629a0a7d64aa0e3efa1d";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
@@ -685,15 +659,15 @@
   };
   src-firmware-master = {
     pname = "src-firmware-master";
-    version = "9934dbd5541bb49e2063089437a981f752c87b7f";
+    version = "89e12409938625191885ecf46b9e6bd908602cac";
     src = fetchgit {
       url = "https://github.com/armbian/firmware";
-      rev = "9934dbd5541bb49e2063089437a981f752c87b7f";
+      rev = "89e12409938625191885ecf46b9e6bd908602cac";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-u8xQBQ1MBHMDh2uvyvnAt1RmbKUTKUmOYxK3bb/UitY=";
+      sha256 = "03l7aj60ymsfk55g4in4ysc5hn5vsxiky9zxrb21n47bzcw36x6n";
     };
   };
   src-kernel-branch-linux-6-18-2 = {
@@ -748,19 +722,6 @@
       sha256 = "sha256-VuGB50NhujJWsnDym4Ahv5zxa1TaP/VzhdN7PluuuwQ=";
     };
   };
-  src-linux-branch-lenovo-x13s-linux-7-0-y = {
-    pname = "src-linux-branch-lenovo-x13s-linux-7-0-y";
-    version = "d73346660f8f61ffb6e716c68ad97687eb63a8c7";
-    src = fetchgit {
-      url = "https://github.com/steev/linux.git";
-      rev = "d73346660f8f61ffb6e716c68ad97687eb63a8c7";
-      fetchSubmodules = false;
-      deepClone = false;
-      leaveDotGit = false;
-      sparseCheckout = [ ];
-      sha256 = "sha256-vCGwSplTWTchyA6xcWhornGjr7GpytHwXNAAtMp10AY=";
-    };
-  };
   src-linux-branch-linux-5-15 = {
     pname = "src-linux-branch-linux-5-15";
     version = "a464bc4feaff7b102dac6362b44ac3303ec7cae1";
@@ -776,10 +737,10 @@
   };
   src-linux-branch-linux-6-12-y = {
     pname = "src-linux-branch-linux-6-12-y";
-    version = "85d82e0d7c2dfd3e75d34f35b7ebbf41f45c9c4e";
+    version = "013075f5de70b3c9e3d12bd3fd15e18faad91552";
     src = fetchgit {
       url = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git";
-      rev = "85d82e0d7c2dfd3e75d34f35b7ebbf41f45c9c4e";
+      rev = "013075f5de70b3c9e3d12bd3fd15e18faad91552";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
@@ -802,10 +763,10 @@
   };
   src-linux-branch-linux-6-18-y = {
     pname = "src-linux-branch-linux-6-18-y";
-    version = "2926d88bb7fc4608fd942453d929c39e4e5ec006";
+    version = "faea3d7bf80f735e5d82e7aff9702cf9001fdb07";
     src = fetchgit {
       url = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git";
-      rev = "2926d88bb7fc4608fd942453d929c39e4e5ec006";
+      rev = "faea3d7bf80f735e5d82e7aff9702cf9001fdb07";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
@@ -828,10 +789,10 @@
   };
   src-linux-branch-linux-6-6-y = {
     pname = "src-linux-branch-linux-6-6-y";
-    version = "0aebf2870d53a8d97e02a99e2103ea0b38950c1b";
+    version = "92d8838b168bf8ed26c1ac4cc2704287f121cb75";
     src = fetchgit {
       url = "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git";
-      rev = "0aebf2870d53a8d97e02a99e2103ea0b38950c1b";
+      rev = "92d8838b168bf8ed26c1ac4cc2704287f121cb75";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
@@ -850,19 +811,6 @@
       leaveDotGit = false;
       sparseCheckout = [ ];
       sha256 = "sha256-vAYtjZMpta9gYOEV7qLFt/rSQCJsFR7CcOEyquX0mCo=";
-    };
-  };
-  src-linux-branch-odroid-6-6-y = {
-    pname = "src-linux-branch-odroid-6-6-y";
-    version = "2721ed4be281c9022b27f0c62618aa7b9fbf6a87";
-    src = fetchgit {
-      url = "https://github.com/hardkernel/linux";
-      rev = "2721ed4be281c9022b27f0c62618aa7b9fbf6a87";
-      fetchSubmodules = false;
-      deepClone = false;
-      leaveDotGit = false;
-      sparseCheckout = [ ];
-      sha256 = "sha256-3BlUh0NrwfdLOX5aVh3vYqvpgkSubP/MSSX/exbUoBA=";
     };
   };
   src-linux-branch-rpi-7-0-y = {
@@ -919,15 +867,15 @@
   };
   src-linux-firmware-master = {
     pname = "src-linux-firmware-master";
-    version = "bf992df7a95b5e19bb8f8546eb4d7c53ab2598d0";
+    version = "69bc1ab24120d05e10f9a223f7ef49a517d0cbf1";
     src = fetchgit {
       url = "https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git";
-      rev = "bf992df7a95b5e19bb8f8546eb4d7c53ab2598d0";
+      rev = "69bc1ab24120d05e10f9a223f7ef49a517d0cbf1";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-+lEHWOh/rYaBra2ea/rSYa6EZoscbbCsdAQoC4gUexM=";
+      sha256 = "0d42sn61bc15kj0q4c6la01hq77zcndqcc75hyvg65acax2w2ia1";
     };
   };
   src-linux-rockchip-branch-rk-6-1-rkr5-1 = {
@@ -984,41 +932,41 @@
   };
   src-ma35d1-arm-trusted-firmware-v2-3-branch-master = {
     pname = "src-ma35d1-arm-trusted-firmware-v2-3-branch-master";
-    version = "24390abf587f10f4992fac94b02065a19b6186d3";
+    version = "55794cc3308f7d1e9433e5dc757c9c20c571f775";
     src = fetchgit {
       url = "https://github.com/OpenNuvoton/MA35D1_arm-trusted-firmware-v2.3.git";
-      rev = "24390abf587f10f4992fac94b02065a19b6186d3";
+      rev = "55794cc3308f7d1e9433e5dc757c9c20c571f775";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-lNHbkj/iyBBf1toGoazs3J5eAmwWM63WlcAHhjZWQ8k=";
+      sha256 = "10086y0hdm9fbwvchhv2lzdkxxnc8vvqbpgpv20d2vdjaz98cgsa";
     };
   };
   src-ma35d1-linux-5-10-y-branch-master = {
     pname = "src-ma35d1-linux-5-10-y-branch-master";
-    version = "fd283f6236c07c22e94d654859ea16568c9ef9bf";
+    version = "ebe7c9541dc1ea46a5d76282235d2f5fae343978";
     src = fetchgit {
       url = "https://github.com/OpenNuvoton/MA35D1_linux-5.10.y.git";
-      rev = "fd283f6236c07c22e94d654859ea16568c9ef9bf";
+      rev = "ebe7c9541dc1ea46a5d76282235d2f5fae343978";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-cpFplEsztuzFDEakuu6VAWp/WeWVsHORm5PdX3pnQO0=";
+      sha256 = "0irjfgph25nigdvi5pb1qx0wsjm3bb2xy3kxq1qpvk4ym4s83ghl";
     };
   };
   src-ma35d1-u-boot-v2020-07-branch-master = {
     pname = "src-ma35d1-u-boot-v2020-07-branch-master";
-    version = "3f7c5bea93f7a064ce8ad2dcbf23fe540c2427d3";
+    version = "73bf3174549044c3c936492b53c54d0924a629dc";
     src = fetchgit {
       url = "https://github.com/OpenNuvoton/MA35D1_u-boot-v2020.07.git";
-      rev = "3f7c5bea93f7a064ce8ad2dcbf23fe540c2427d3";
+      rev = "73bf3174549044c3c936492b53c54d0924a629dc";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-Mlu9dyWHdbmmXuzQSncZ324vmZoiHIv2qRlsv5e09Ok=";
+      sha256 = "1yhvjkl7p0y94yg88knb6jp2m1wna130bhkczl258gvini7pi0fv";
     };
   };
   src-phytium-linux-kernel-branch-linux-6-6 = {
@@ -1075,28 +1023,28 @@
   };
   src-ti-linux-kernel-branch-ti-linux-6-18-y = {
     pname = "src-ti-linux-kernel-branch-ti-linux-6-18-y";
-    version = "97becb13b81c314c1d17fcf2226aac9a32086f3d";
+    version = "63ef7e2f5df9b37eb96b346335c01a11d90f7b7d";
     src = fetchgit {
       url = "https://github.com/TexasInstruments/ti-linux-kernel";
-      rev = "97becb13b81c314c1d17fcf2226aac9a32086f3d";
+      rev = "63ef7e2f5df9b37eb96b346335c01a11d90f7b7d";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-EL6DZvCF428/Vkw1QpKPDVyzA1oyjh9kO+yfInvH6IY=";
+      sha256 = "0wyrv6bjyg77gdfqgzfxkip61mqybxqw669mbxg8j6kfa93r0z3c";
     };
   };
   src-ti-u-boot-branch-ti-u-boot-2026-01 = {
     pname = "src-ti-u-boot-branch-ti-u-boot-2026-01";
-    version = "a0c21f799732ae350ebc31da24297d12f3e945f4";
+    version = "17e4757f59260e07e3af17387a5dc0fca3ca05df";
     src = fetchgit {
       url = "https://github.com/TexasInstruments/ti-u-boot";
-      rev = "a0c21f799732ae350ebc31da24297d12f3e945f4";
+      rev = "17e4757f59260e07e3af17387a5dc0fca3ca05df";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-7JHtmCVzBg9jL5dAUw3MjaY121aYUdKxGrFBze5XKGo=";
+      sha256 = "0zlghvcbm5c02xyszb44p6gi8isjd0f0jsxv4lbd3fva11fm1xbh";
     };
   };
   src-trusted-firmware-a-commit-decacb88cfe882cb09ddd613ecaf1323d3fe6c22 = {
@@ -1439,15 +1387,15 @@
   };
   uboot-branch-master = {
     pname = "uboot-branch-master";
-    version = "3f7c5bea93f7a064ce8ad2dcbf23fe540c2427d3";
+    version = "73bf3174549044c3c936492b53c54d0924a629dc";
     src = fetchgit {
       url = "https://github.com/OpenNuvoton/MA35D1_u-boot-v2020.07.git";
-      rev = "3f7c5bea93f7a064ce8ad2dcbf23fe540c2427d3";
+      rev = "73bf3174549044c3c936492b53c54d0924a629dc";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-Mlu9dyWHdbmmXuzQSncZ324vmZoiHIv2qRlsv5e09Ok=";
+      sha256 = "1yhvjkl7p0y94yg88knb6jp2m1wna130bhkczl258gvini7pi0fv";
     };
   };
   uboot-branch-next-dev-buildroot = {
@@ -1504,15 +1452,15 @@
   };
   uboot-branch-ti-u-boot-2026-01 = {
     pname = "uboot-branch-ti-u-boot-2026-01";
-    version = "a0c21f799732ae350ebc31da24297d12f3e945f4";
+    version = "17e4757f59260e07e3af17387a5dc0fca3ca05df";
     src = fetchgit {
       url = "https://github.com/TexasInstruments/ti-u-boot";
-      rev = "a0c21f799732ae350ebc31da24297d12f3e945f4";
+      rev = "17e4757f59260e07e3af17387a5dc0fca3ca05df";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-7JHtmCVzBg9jL5dAUw3MjaY121aYUdKxGrFBze5XKGo=";
+      sha256 = "0zlghvcbm5c02xyszb44p6gi8isjd0f0jsxv4lbd3fva11fm1xbh";
     };
   };
   uboot-branch-v2018-01-solidrun-a38x = {
