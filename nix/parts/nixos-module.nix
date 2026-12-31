@@ -9,6 +9,7 @@ self:
 
 let
   cfg = config.hardware.nixbian;
+  isNixos2611 = lib.versionAtLeast (pkgs.lib.trivial.release or "0") "26.11";
 
   # Effective kernel configuration mode.
   # `configType` is DEPRECATED and only serves as a fallback when the user
@@ -485,9 +486,16 @@ in
 
     # 4b. SD Card Wear Mitigation
     boot.tmp.useTmpfs = lib.mkIf cfg.sdCard.wearMitigation.enable (lib.mkDefault true);
-    services.journald.extraConfig = lib.mkIf cfg.sdCard.wearMitigation.enable (
-      lib.mkDefault "Storage=volatile"
-    );
+    # 26.11 : `services.journald.extraConfig` a ete supprimee ; la valeur est
+    # portee par `services.journald.settings.Journal.Storage`. Le choix est
+    # conditionne a la version pour preserver la parite drvPath 26.05.
+    services.journald =
+      lib.optionalAttrs (!isNixos2611) {
+        extraConfig = lib.mkIf cfg.sdCard.wearMitigation.enable (lib.mkDefault "Storage=volatile");
+      }
+      // lib.optionalAttrs isNixos2611 {
+        settings.Journal.Storage = lib.mkIf cfg.sdCard.wearMitigation.enable (lib.mkDefault "volatile");
+      };
     zramSwap.enable = lib.mkIf cfg.sdCard.wearMitigation.enable (lib.mkDefault true);
 
     # 4c. Security Hardening

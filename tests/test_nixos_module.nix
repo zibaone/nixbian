@@ -1,6 +1,7 @@
 let
   self = builtins.getFlake ("path:" + (toString ../.));
   pkgs = self.inputs.nixpkgs.legacyPackages.x86_64-linux;
+  isNixos2611 = pkgs.lib.versionAtLeast (pkgs.lib.trivial.release or "0") "26.11";
 
   # Evaluate a mock NixOS configuration utilizing our flake's module
   nixos = self.inputs.nixpkgs.lib.nixosSystem {
@@ -77,7 +78,11 @@ let
 
   # 4. Verification of Wear Mitigation
   hasTmpfs = nixos.config.boot.tmp.useTmpfs;
-  hasVolatileJournal = nixos.config.services.journald.extraConfig == "Storage=volatile";
+  hasVolatileJournal =
+    if isNixos2611 then
+      nixos.config.services.journald.settings.Journal.Storage == "volatile"
+    else
+      nixos.config.services.journald.extraConfig == "Storage=volatile";
   hasZram = nixos.config.zramSwap.enable;
 
   # 5. Verification of Hardening
