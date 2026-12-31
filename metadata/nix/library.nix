@@ -536,7 +536,7 @@ rec {
         patches = getPatches (meta.uboot.patches or [ ]);
         version' = if version != null then version else "custom";
       in
-      pkgs.buildUBoot {
+      (pkgs.buildUBoot {
         defconfig = meta.uboot.config;
         extraMeta.platforms =
           let
@@ -640,7 +640,18 @@ rec {
           else
             # For everything else, try to be safe but include common files
             lib.unique (base ++ rockchip ++ starfive);
-      };
+      }).overrideAttrs
+        (old: {
+          # nixpkgs 26.11 porte SWIG 4.5.1, qui ne génère plus de wrappers
+          # Python 3 sans `-py3` : `scripts/dtc/pylibfdt` (U-Boot v2025.04)
+          # produisait sinon du code Python 2 (PyInt_AsLong / PyString_FromString)
+          # et `scripts_dtc` échouait à la compilation (build 26.11-kodi22).
+          postPatch = (old.postPatch or "") + ''
+            substituteInPlace scripts/dtc/pylibfdt/Makefile \
+              --replace-fail 'SWIG_OPTS="-I$(LIBFDT_srcdir) -I$(LIBFDT_srcdir)/.."' \
+                             'SWIG_OPTS="-I$(LIBFDT_srcdir) -I$(LIBFDT_srcdir)/.. -py3"'
+          '';
+        });
 
   # Helper to build upstream U-Boot from denx.de (without Armbian patches)
   buildUpstreamUBoot =
