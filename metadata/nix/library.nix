@@ -655,7 +655,7 @@ rec {
         sha256 = lib.fakeSha256;
       };
     in
-    pkgs.buildUBoot {
+    (pkgs.buildUBoot {
       inherit defconfig src version;
       extraPatches = [ ];
       makeFlags = [ "CROSS_COMPILE=${pkgs.stdenv.cc.targetPrefix}" ];
@@ -663,7 +663,18 @@ rec {
         ln -sf Licenses/gpl-2.0.txt GPL
         ln -sf Licenses/bsd-2-clause.txt BSD-2-Clause
       '';
-    };
+    }).overrideAttrs
+      (old: {
+        # nixpkgs 26.11 porte SWIG 4.5.1, qui ne génère plus de wrappers
+        # Python 3 sans `-py3` : `scripts/dtc/pylibfdt` (U-Boot v2025.04)
+        # produisait sinon du code Python 2 (PyInt_AsLong / PyString_FromString)
+        # et `scripts_dtc` échouait à la compilation (build 26.11-kodi22).
+        postPatch = (old.postPatch or "") + ''
+          substituteInPlace scripts/dtc/pylibfdt/Makefile \
+            --replace-fail 'SWIG_OPTS="-I$(LIBFDT_srcdir) -I$(LIBFDT_srcdir)/.."' \
+                           'SWIG_OPTS="-I$(LIBFDT_srcdir) -I$(LIBFDT_srcdir)/.. -py3"'
+        '';
+      });
 
   # Helper to build firmware
   buildFirmware = args: (import ./firmware.nix { inherit pkgs; }).build args;
