@@ -551,8 +551,7 @@ rec {
         patches = getPatches (meta.uboot.patches or [ ]);
         version' = if version != null then version else "custom";
       in
-      pkgs.buildUBoot {
-        swig = swigForUBoot;
+      (pkgs.buildUBoot {
         defconfig = meta.uboot.config;
         extraMeta.platforms =
           let
@@ -656,7 +655,14 @@ rec {
           else
             # For everything else, try to be safe but include common files
             lib.unique (base ++ rockchip ++ starfive);
-      };
+      }).overrideAttrs
+        (old: {
+          # Remplacer SWIG 4.5.1 par 4.4.1 dans nativeBuildInputs
+          # (pkgsCross.buildUBoot n'expose pas d'override d'argument).
+          nativeBuildInputs = builtins.map (
+            d: if d == pkgs.swig then swigForUBoot else d
+          ) old.nativeBuildInputs;
+        });
 
   # Helper to build upstream U-Boot from denx.de (without Armbian patches)
   buildUpstreamUBoot =
@@ -671,8 +677,7 @@ rec {
         sha256 = lib.fakeSha256;
       };
     in
-    pkgs.buildUBoot {
-      swig = swigForUBoot;
+    (pkgs.buildUBoot {
       inherit defconfig src version;
       extraPatches = [ ];
       makeFlags = [ "CROSS_COMPILE=${pkgs.stdenv.cc.targetPrefix}" ];
@@ -680,7 +685,12 @@ rec {
         ln -sf Licenses/gpl-2.0.txt GPL
         ln -sf Licenses/bsd-2-clause.txt BSD-2-Clause
       '';
-    };
+    }).overrideAttrs
+      (old: {
+        nativeBuildInputs = builtins.map (
+          d: if d == pkgs.swig then swigForUBoot else d
+        ) old.nativeBuildInputs;
+      });
 
   # Helper to build firmware
   buildFirmware = args: (import ./firmware.nix { inherit pkgs; }).build args;
