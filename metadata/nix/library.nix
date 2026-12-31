@@ -551,7 +551,8 @@ rec {
         patches = getPatches (meta.uboot.patches or [ ]);
         version' = if version != null then version else "custom";
       in
-      (pkgs.buildUBoot.override { swig = swigForUBoot; }) {
+      pkgs.buildUBoot {
+        swig = swigForUBoot;
         defconfig = meta.uboot.config;
         extraMeta.platforms =
           let
@@ -670,7 +671,8 @@ rec {
         sha256 = lib.fakeSha256;
       };
     in
-    (pkgs.buildUBoot.override { swig = swigForUBoot; }) {
+    pkgs.buildUBoot {
+      swig = swigForUBoot;
       inherit defconfig src version;
       extraPatches = [ ];
       makeFlags = [ "CROSS_COMPILE=${pkgs.stdenv.cc.targetPrefix}" ];
