@@ -662,6 +662,13 @@ rec {
           nativeBuildInputs = builtins.map (
             d: if d == pkgs.swig then swigForUBoot else d
           ) old.nativeBuildInputs;
+          # nixpkgs 26.11 remplace -Wno-graph_child_address par
+          # -Eno-node_name_not_empty (dtc >= 1.7.1), mais le dtc vendu dans
+          # U-Boot v2025.04 ne connait pas cette vérification :
+          # FATAL ERROR: Unrecognized check name "node_name_not_empty".
+          postPatch = builtins.replaceStrings [ "-Eno-node_name_not_empty" ] [ "-Wno-graph_child_address" ] (
+            old.postPatch or ""
+          );
         });
 
   # Helper to build upstream U-Boot from denx.de (without Armbian patches)
@@ -690,6 +697,9 @@ rec {
         nativeBuildInputs = builtins.map (
           d: if d == pkgs.swig then swigForUBoot else d
         ) old.nativeBuildInputs;
+        postPatch = builtins.replaceStrings [ "-Eno-node_name_not_empty" ] [ "-Wno-graph_child_address" ] (
+          old.postPatch or ""
+        );
       });
 
   # Helper to build firmware
