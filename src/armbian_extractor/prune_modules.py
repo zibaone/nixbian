@@ -76,6 +76,10 @@ COPIED_METADATA = (
     "modules.builtin",
     "modules.builtin.modinfo",
     "modules.order",
+    # NixOS 26.11 attend modules.cer dans la sortie prunée (signature des
+    # modules) ; sans ce fichier `linux-7.3.6-modules.drv` échoue au cp.
+    # Guardé par `os.path.isfile` : no-op sur les noyaux 26.05 qui ne l'ont pas.
+    "modules.cer",
 )
 
 
